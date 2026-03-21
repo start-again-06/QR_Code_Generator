@@ -40,10 +40,7 @@ The system is designed to be:
 
 1. User enters text or URL in the input field  
 2. On clicking **Generate**, a request is triggered  
-3. QR code is generated using:
-
-https://api.qrserver.com/v1/create-qr-code/
-
+3. QR code is generated 
 4. The generated QR image is displayed dynamically  
 5. User can download or reuse the QR  
 
