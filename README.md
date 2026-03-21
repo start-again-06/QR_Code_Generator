@@ -72,19 +72,6 @@ sequenceDiagram
 
 ---
 
-## Project Structure  
-
-```
-QR_Code_Generator/
-│
-├── index.html      # Core UI structure
-├── style.css       # Styling
-├── script.js       # Logic & API handling
-└── README.md       # Documentation
-```
-
----
-
 ## Core Modules  
 
 ### Input Handler  
